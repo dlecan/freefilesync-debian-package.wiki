@@ -5,4 +5,13 @@ http://www.freefilesync.org/download.php
 
 - Convert zip to tar.xz
  - unzip to `freefilesync_$VERSION`
- - `tar -Jcf freefilesync_$VERSION.tar.gz freefilesync_$VERSION`
+ - `tar -Jcf freefilesync_$VERSION.orig.tar.gz freefilesync_$VERSION`
+- Go to packaging folder
+- Extract .xz
+- Edit `$SRC_PKG/debian/changelog`
+- Copy `$SRC_PKG/debian` to `freefilesync_$VERSION`
+- Go to `freefilesync_$VERSION` folder
+- Copy `$SRC_PKG/debian` to current folder
+- Build upload request with `debuild -S -sa --source-option=--include-binaries`
+- `cd ..`
+- Upload to PPA: `dput ppa:freefilesync/ffs freefilesync_$VERSION-0ubuntu1~trusty_source.changes`
