@@ -14,4 +14,4 @@ http://www.freefilesync.org/download.php
 - Copy `$SRC_PKG/debian` to current folder
 - Build upload request with `debuild -S -sa --source-option=--include-binaries`
 - `cd ..`
-- Upload to PPA: `dput ppa:freefilesync/ffs freefilesync_$VERSION-0ubuntu1~trusty_source.changes`
+- Upload to PPA: `dput ppa:freefilesync/ffs freefilesync_$VERSION-0ubuntu1~$SERIES_source.changes`
