@@ -8,9 +8,8 @@
 ## Packaging
 
 - Download sources
-
-    http://www.freefilesync.org/download.php
-    http://sourceforge.net/projects/zenxml/
+ - FreeFileSynch: http://www.freefilesync.org/download.php
+ - ZenXML: http://sourceforge.net/projects/zenxml/
 
 - Convert zip to tar.xz
  - unzip FFS into `freefilesync_$VERSION`
