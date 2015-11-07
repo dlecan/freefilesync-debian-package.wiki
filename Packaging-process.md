@@ -1,11 +1,15 @@
 # Packaging process
 
 - Download sources
-http://www.freefilesync.org/download.php
+
+    http://www.freefilesync.org/download.php
+    http://sourceforge.net/projects/zenxml/
 
 - Convert zip to tar.xz
- - unzip to `freefilesync_$VERSION`
- - `tar -Jcf freefilesync_$VERSION.orig.tar.gz freefilesync_$VERSION`
+ - unzip FFS into `freefilesync_$VERSION`
+ - unzip ZenXML into `zenXml`
+ - copy `zenXml/zenxml` into `freefilesync_$VERSION`
+ - `tar -Jcf freefilesync_$VERSION.orig.tar.xz freefilesync_$VERSION`
 - Go to packaging folder
 - Extract .xz
 - Edit `$SRC_PKG/debian/changelog`
