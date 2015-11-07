@@ -7,7 +7,7 @@
 
 ## Packaging
 
-- Download sources
+- Download latest sources:
  - FreeFileSynch: http://www.freefilesync.org/download.php
  - ZenXML: http://sourceforge.net/projects/zenxml/
 
