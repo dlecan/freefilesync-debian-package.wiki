@@ -1,5 +1,12 @@
 # Packaging process
 
+## Prerequises
+
+- Ubuntu >= 14.04
+- `sudo apt-get devscripts dput`
+
+## Packaging
+
 - Download sources
 
     http://www.freefilesync.org/download.php
