@@ -8,7 +8,7 @@
 ## Packaging
 
 - Download latest sources:
- - FreeFileSynch: http://www.freefilesync.org/download.php
+ - FreeFileSync: http://www.freefilesync.org/download.php
  - ZenXML: http://sourceforge.net/projects/zenxml/
 
 - Convert zip to tar.xz
